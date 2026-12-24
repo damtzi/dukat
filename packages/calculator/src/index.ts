@@ -1,4 +1,5 @@
 export * from "./amount.ts";
+export * from "./compare.ts";
 export * from "./growth.ts";
 export * from "./ike.ts";
 export * from "./ikze.ts";
