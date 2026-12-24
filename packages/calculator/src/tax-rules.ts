@@ -13,6 +13,12 @@ export interface TaxRules {
 		readonly savingsAllowance: number;
 		readonly source: string;
 	};
+	readonly ike: {
+		readonly yearlyLimit: number;
+		/** On the interest, when withdrawn early. */
+		readonly earlyRate: number;
+		readonly source: string;
+	};
 }
 
 const rules2027: TaxRules = {
@@ -23,6 +29,11 @@ const rules2027: TaxRules = {
 		rate: 0.0085,
 		savingsAllowance: 25_000,
 		source: "Dz.U. 2026 poz. 1098, art. 23, 26 and 43"
+	},
+	ike: {
+		yearlyLimit: 30_099,
+		earlyRate: 0.19,
+		source: "M.P. 2026 poz. 1081; PIT art. 21 ust. 1 pkt 58a and art. 30a ust. 1 pkt 10"
 	}
 };
 
