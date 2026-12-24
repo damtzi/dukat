@@ -3,20 +3,34 @@
 	"private": true,
 	"type": "module",
 	"scripts": {
-		"dev": "turbo run dev",
 		"build": "turbo run build",
 		"check-types": "turbo run check-types",
+		"dev": "turbo run dev",
 		"test": "turbo run test",
-		"deploy": "pnpm --filter @dukat/web run deploy",
-		"destroy": "pnpm --filter @dukat/web run destroy",
 		"lint": "oxlint",
 		"format": "oxfmt",
-		"format:check": "oxfmt --check"
+		"format:check": "oxfmt --check",
+		"lint-staged": "lint-staged",
+		"prepare": "husky",
+		"deploy": "pnpm --filter @dukat/web run deploy",
+		"destroy": "pnpm --filter @dukat/web run destroy"
 	},
 	"devDependencies": {
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-conventional": "^21.3.0",
+		"@commitlint/types": "^21.3.0",
+		"husky": "^9.1.7",
+		"lint-staged": "^17.7.1",
 		"oxfmt": "^0.84.0",
 		"oxlint": "^1.99.0",
 		"turbo": "^2.11.17"
+	},
+	"lint-staged": {
+		"*.{js,cjs,mjs,ts,svelte}": [
+			"oxlint --fix --no-error-on-unmatched-pattern",
+			"oxfmt --no-error-on-unmatched-pattern"
+		],
+		"*.{json,md,css,html,yml,yaml}": "oxfmt --no-error-on-unmatched-pattern"
 	},
 	"engines": {
 		"node": ">=24.11.1"

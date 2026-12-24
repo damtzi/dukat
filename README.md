@@ -20,6 +20,8 @@ pnpm lint         # lint with oxlint
 pnpm format       # format with oxfmt
 ```
 
+Git hooks lint and format staged files, and check that commit messages follow Conventional Commits with a sentence-case subject, such as `feat: Add deposit calculator`.
+
 Add a shadcn-svelte component from `apps/web`:
 
 ```sh
