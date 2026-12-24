@@ -1,0 +1,9 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true
+	},
+	// Lets TypeScript 7 check .svelte files.
+	"contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
+	"include": ["src", "vite.config.ts", "alchemy.run.ts"]
+}

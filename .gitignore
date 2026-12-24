@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+
+# Build output
+.turbo
+.svelte-kit
+build
+dist
+
+# Alchemy local state and credentials
+.alchemy
+
+# Env
+.env
+.env.*
+!.env.example

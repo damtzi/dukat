@@ -1,0 +1,20 @@
+{
+	"name": "dukat",
+	"private": true,
+	"type": "module",
+	"packageManager": "pnpm@12.27.0",
+	"engines": {
+		"node": ">=24.11.1"
+	},
+	"scripts": {
+		"dev": "turbo run dev",
+		"build": "turbo run build",
+		"check": "turbo run check",
+		"test": "turbo run test",
+		"deploy": "pnpm --filter @dukat/web run deploy",
+		"destroy": "pnpm --filter @dukat/web run destroy"
+	},
+	"devDependencies": {
+		"turbo": "^2.11.17"
+	}
+}
