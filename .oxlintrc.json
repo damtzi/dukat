@@ -1,0 +1,43 @@
+{
+	"$schema": "./node_modules/oxlint/configuration_schema.json",
+	"plugins": ["typescript", "unicorn"],
+	"categories": {
+		"correctness": "error"
+	},
+	"env": {
+		"builtin": true,
+		"browser": true,
+		"node": true
+	},
+	"ignorePatterns": [".agents", ".amp"],
+	"rules": {
+		"no-array-constructor": "error",
+		"no-case-declarations": "error",
+		"no-console": "warn",
+		"no-empty": "error",
+		"no-fallthrough": "error",
+		"no-prototype-builtins": "error",
+		"no-regex-spaces": "error",
+		"no-unused-vars": ["warn", { "argsIgnorePattern": "^_" }],
+		"no-var": "error",
+		"prefer-const": "error",
+		"prefer-rest-params": "error",
+		"prefer-spread": "error",
+		"typescript/ban-ts-comment": "error",
+		"typescript/no-empty-object-type": "error",
+		"typescript/no-explicit-any": "warn",
+		"typescript/no-namespace": "error",
+		"typescript/no-require-imports": "error",
+		"typescript/no-unnecessary-type-constraint": "error",
+		"typescript/no-unsafe-function-type": "error"
+	},
+	"overrides": [
+		{
+			// Svelte props are destructured with `let` so that updates stay reactive.
+			"files": ["**/*.svelte"],
+			"rules": {
+				"prefer-const": "off"
+			}
+		}
+	]
+}

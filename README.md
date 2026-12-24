@@ -16,6 +16,8 @@ pnpm install
 pnpm dev          # start the app
 pnpm check-types  # type-check
 pnpm test         # run tests
+pnpm lint         # lint with oxlint
+pnpm format       # format with oxfmt
 ```
 
 Add a shadcn-svelte component from `apps/web`:

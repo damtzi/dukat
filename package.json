@@ -12,9 +12,14 @@
 		"check-types": "turbo run check-types",
 		"test": "turbo run test",
 		"deploy": "pnpm --filter @dukat/web run deploy",
-		"destroy": "pnpm --filter @dukat/web run destroy"
+		"destroy": "pnpm --filter @dukat/web run destroy",
+		"lint": "oxlint",
+		"format": "oxfmt",
+		"format:check": "oxfmt --check"
 	},
 	"devDependencies": {
+		"oxfmt": "^0.84.0",
+		"oxlint": "^1.99.0",
 		"turbo": "^2.11.17"
 	}
 }
