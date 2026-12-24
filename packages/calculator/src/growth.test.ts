@@ -16,12 +16,13 @@ describe("calculateGrowth", () => {
 			const result = yield* calculateGrowth({ amount: 1000, product: savings, period: 12 });
 			assert.deepStrictEqual(result, {
 				payments: [
-					{ month: 3, interest: 10 },
-					{ month: 6, interest: 10.1 },
-					{ month: 9, interest: 10.2 },
-					{ month: 12, interest: 10.3 }
+					{ month: 3, interest: 10, tax: 0, balance: 1010 },
+					{ month: 6, interest: 10.1, tax: 0, balance: 1020.1 },
+					{ month: 9, interest: 10.2, tax: 0, balance: 1030.3 },
+					{ month: 12, interest: 10.3, tax: 0, balance: 1040.6 }
 				],
 				interest: 40.6,
+				tax: 0,
 				balance: 1040.6,
 				monthsWithoutInterest: 0
 			});
