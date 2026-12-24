@@ -19,6 +19,13 @@ export interface TaxRules {
 		readonly earlyRate: number;
 		readonly source: string;
 	};
+	readonly ikze: {
+		/** For people who aren't self-employed. */
+		readonly yearlyLimit: number;
+		/** On the whole amount, when the withdrawal conditions are met. */
+		readonly qualifyingRate: number;
+		readonly source: string;
+	};
 }
 
 const rules2027: TaxRules = {
@@ -34,6 +41,12 @@ const rules2027: TaxRules = {
 		yearlyLimit: 30_099,
 		earlyRate: 0.19,
 		source: "M.P. 2026 poz. 1081; PIT art. 21 ust. 1 pkt 58a and art. 30a ust. 1 pkt 10"
+	},
+	ikze: {
+		yearlyLimit: 12_039.6,
+		qualifyingRate: 0.1,
+		source:
+			"M.P. 2026 poz. 1062; PIT art. 20 ust. 1, art. 26 ust. 1 pkt 2b and art. 30 ust. 1 pkt 14"
 	}
 };
 

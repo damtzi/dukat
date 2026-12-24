@@ -1,6 +1,7 @@
 export * from "./amount.ts";
 export * from "./growth.ts";
 export * from "./ike.ts";
+export * from "./ikze.ts";
 export * from "./no-wrapper.ts";
 export * from "./oki.ts";
 export * from "./product.ts";
