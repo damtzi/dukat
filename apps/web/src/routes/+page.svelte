@@ -1,14 +1,14 @@
 <script lang="ts">
-	import { Field, FieldLabel } from '@ui-sdk/svelte/field';
+	import { Field, FieldLabel } from "@ui-sdk/svelte/field";
 	import {
 		NumberInput,
 		NumberInputControl,
 		NumberInputDecrement,
 		NumberInputGroup,
 		NumberInputIncrement
-	} from '@ui-sdk/svelte/number-input';
-	import { Button } from '#lib/components/ui/button/index.js';
-	import * as Dialog from '#lib/components/ui/dialog/index.js';
+	} from "@ui-sdk/svelte/number-input";
+	import { Button } from "#lib/components/ui/button/index.js";
+	import * as Dialog from "#lib/components/ui/dialog/index.js";
 </script>
 
 <svelte:head>
@@ -29,20 +29,24 @@
 			min={0}
 			step={100}
 			locale="pl-PL"
-			format={{ style: 'currency', currency: 'PLN', maximumFractionDigits: 0 }}
+			format={{ style: "currency", currency: "PLN", maximumFractionDigits: 0 }}
 		>
 			<NumberInputGroup
 				class="flex h-9 overflow-hidden rounded-md border border-input shadow-xs focus-within:border-ring focus-within:ring-3 focus-within:ring-ring/50"
 			>
 				<NumberInputDecrement
 					aria-label="Zmniejsz"
-					class="w-9 hover:bg-muted data-disabled:opacity-50">−</NumberInputDecrement
+					class="w-9 hover:bg-muted data-disabled:opacity-50"
 				>
+					−
+				</NumberInputDecrement>
 				<NumberInputControl class="min-w-0 flex-1 text-center tabular-nums outline-none" />
 				<NumberInputIncrement
 					aria-label="Zwiększ"
-					class="w-9 hover:bg-muted data-disabled:opacity-50">+</NumberInputIncrement
+					class="w-9 hover:bg-muted data-disabled:opacity-50"
 				>
+					+
+				</NumberInputIncrement>
 			</NumberInputGroup>
 		</NumberInput>
 	</Field>

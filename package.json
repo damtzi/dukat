@@ -2,10 +2,6 @@
 	"name": "dukat",
 	"private": true,
 	"type": "module",
-	"packageManager": "pnpm@12.27.0",
-	"engines": {
-		"node": ">=24.11.1"
-	},
 	"scripts": {
 		"dev": "turbo run dev",
 		"build": "turbo run build",
@@ -21,5 +17,9 @@
 		"oxfmt": "^0.84.0",
 		"oxlint": "^1.99.0",
 		"turbo": "^2.11.17"
-	}
+	},
+	"engines": {
+		"node": ">=24.11.1"
+	},
+	"packageManager": "pnpm@12.27.0"
 }

@@ -1,11 +1,11 @@
-import * as Cloudflare from '@alchemy.run/cloudflare';
-import * as Alchemy from 'alchemy';
-import * as Effect from 'effect/Effect';
+import * as Cloudflare from "@alchemy.run/cloudflare";
+import * as Alchemy from "alchemy";
+import * as Effect from "effect/Effect";
 
-export const Website = Cloudflare.Website.SvelteKit('Website');
+export const Website = Cloudflare.Website.SvelteKit("Website");
 
 export default Alchemy.Stack(
-	'Dukat',
+	"Dukat",
 	{
 		providers: Cloudflare.providers(),
 		state: Cloudflare.state()

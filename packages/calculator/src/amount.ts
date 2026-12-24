@@ -1,4 +1,4 @@
-import { Schema } from 'effect';
+import { Schema } from "effect";
 
 /**
  * An amount of money the user enters, in złoty: not negative, with whole grosze.
@@ -9,7 +9,7 @@ import { Schema } from 'effect';
 export const Amount = Schema.Finite.check(
 	Schema.isGreaterThanOrEqualTo(0),
 	Schema.isMultipleOf(0.01)
-).pipe(Schema.brand('Amount'));
+).pipe(Schema.brand("Amount"));
 
 export type Amount = typeof Amount.Type;
 
