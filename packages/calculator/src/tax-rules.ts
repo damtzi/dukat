@@ -7,12 +7,23 @@ export interface TaxRules {
 	readonly asOf: string;
 	/** Tax on interest, taken by the bank at each payment. */
 	readonly belka: { readonly rate: number; readonly source: string };
+	/** Yearly tax on the average balance above the allowance for savings. */
+	readonly oki: {
+		readonly rate: number;
+		readonly savingsAllowance: number;
+		readonly source: string;
+	};
 }
 
 const rules2027: TaxRules = {
 	year: 2027,
 	asOf: "2026-12-24",
-	belka: { rate: 0.19, source: "PIT art. 30a ust. 1 pkt 3; Ordynacja podatkowa art. 63 § 1a" }
+	belka: { rate: 0.19, source: "PIT art. 30a ust. 1 pkt 3; Ordynacja podatkowa art. 63 § 1a" },
+	oki: {
+		rate: 0.0085,
+		savingsAllowance: 25_000,
+		source: "Dz.U. 2026 poz. 1098, art. 23, 26 and 43"
+	}
 };
 
 const rulesByYear: ReadonlyMap<number, TaxRules> = new Map([[rules2027.year, rules2027]]);
