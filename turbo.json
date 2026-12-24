@@ -9,9 +9,9 @@
 				".svelte-kit/output/**"
 			]
 		},
-		"check": {
+		"check-types": {
 			"dependsOn": [
-				"^check"
+				"^check-types"
 			]
 		},
 		"test": {},

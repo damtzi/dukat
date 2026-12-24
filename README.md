@@ -13,9 +13,9 @@ Needs Node 24.11.1 or newer and pnpm.
 
 ```sh
 pnpm install
-pnpm dev     # start the app
-pnpm check   # type-check
-pnpm test    # run tests
+pnpm dev          # start the app
+pnpm check-types  # type-check
+pnpm test         # run tests
 ```
 
 Add a shadcn-svelte component from `apps/web`:

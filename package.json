@@ -9,7 +9,7 @@
 	"scripts": {
 		"dev": "turbo run dev",
 		"build": "turbo run build",
-		"check": "turbo run check",
+		"check-types": "turbo run check-types",
 		"test": "turbo run test",
 		"deploy": "pnpm --filter @dukat/web run deploy",
 		"destroy": "pnpm --filter @dukat/web run destroy"
